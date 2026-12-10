@@ -8,6 +8,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/kezizizi/loveheart-documents2?style=flat-square)](https://github.com/kezizizi/loveheart-documents2/stargazers)
 [![CI](https://img.shields.io/github/actions/workflow/status/kezizizi/loveheart-documents2/ci.yml?style=flat-square&label=CI)](https://github.com/kezizizi/loveheart-documents2/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square)](https://www.python.org/)
 [![生产依赖](https://img.shields.io/badge/%E7%94%9F%E4%BA%A7%E4%BE%9D%E8%B5%96-2%20%E4%B8%AA-2ea44f?style=flat-square)](requirements.txt)
 
@@ -147,7 +148,7 @@ main_table_id = "tblxxxxxxxx"
 - [ ] 正式部署并完成一次真人全流程走查
 - [ ] 学时口径与社团现行的认定标准对齐
 - [ ] 拆分「骨干抽查」视图（当前产品只服务社员自查）
-- [ ] 补 `LICENSE`
+- [x] 采用 MIT License
 
 想推哪一条，开个 Issue 说一声。
 
@@ -174,8 +175,8 @@ python -m pytest          # 246 项，应全绿
 
 ## License
 
-本仓库未附加开源许可文件。[`CLAUDE.md`](CLAUDE.md) 的表述是：**代码供北京大学学生爱心社内部使用**。
+[MIT](LICENSE) © 2026 高梓凯
 
-如果你想把这套做法（数据建模、组件架构、导出管线）搬去自己的社团，欢迎开 Issue 说明用途——同类场景的复用我们乐意讨论。
+你可以自由地把这套做法（数据建模、组件架构、导出管线）搬去自己的社团或项目，保留版权声明即可。同类场景的复用我们乐意讨论——开个 Issue 说一声。
 
 <div align="center"><sub>北京大学学生爱心社 · 爱心足迹</sub></div>
