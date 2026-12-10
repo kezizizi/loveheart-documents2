@@ -800,7 +800,8 @@ main_table_id = "「社员档案」主表的 table_id"
     用户会一直看到「没能读全」，需要人工 refresh。要不要让残缺注册表自动短周期重试
     （代价是每个周期多打 170+ 次请求）值得再权衡。
 - 线上真实库已跑通并**正式部署**（172 张活动表 / 命中 14–29 条记录 / 无敏感字段泄漏），  
-  且已完成一次真人全流程走查。
+  且已完成一次真人全流程走查。生产地址（Streamlit Community Cloud）：  
+  <https://loveheart-documents2-ac7sa9oqzajxx63bazaajg.streamlit.app/>
 
 ---
 

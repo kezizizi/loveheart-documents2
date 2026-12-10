@@ -12,7 +12,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square)](https://www.python.org/)
 [![生产依赖](https://img.shields.io/badge/%E7%94%9F%E4%BA%A7%E4%BE%9D%E8%B5%96-2%20%E4%B8%AA-2ea44f?style=flat-square)](requirements.txt)
 
-[快速开始](#30-秒快速开始) · [在线演示](https://loveheart-footprint-demo.pages.dev/) · [它怎么工作](#它怎么工作) · [为什么用它](#为什么用它) · [贡献](#贡献)
+[快速开始](#30-秒快速开始) · [在线体验](https://loveheart-documents2-ac7sa9oqzajxx63bazaajg.streamlit.app/) · [演示站](https://loveheart-footprint-demo.pages.dev/) · [它怎么工作](#它怎么工作) · [为什么用它](#为什么用它) · [贡献](#贡献)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 它已经**正式部署**并在北大爱心社内部使用，完成了真人全流程走查：**181 张活动问卷表、9 个部组、两个学年库**。
 
-> 只想看界面？打开[在线演示](https://loveheart-footprint-demo.pages.dev/)（虚构数据），或者用下面的演示模式在本地起来。
+> 只想看界面？[演示站](https://loveheart-footprint-demo.pages.dev/)（虚构数据，无需账号，打开即用）；[正式环境](https://loveheart-documents2-ac7sa9oqzajxx63bazaajg.streamlit.app/)需要社员本人的姓名与学号。也可以照下面的演示模式在本地起来。
 
 ---
 
